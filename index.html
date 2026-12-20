@@ -2,7 +2,7 @@
 <html lang="ms">
 <head>
 <meta charset="UTF-8">
-<title>Pautan Pantas Draf Sistem Unit Latihan</title>
+<title>Direktori Sistem — Pembangunan Awal Karier Akademia</title>
 <meta name="claude:search" content="Halaman direktori pautan ke empat sistem dalaman USIM untuk program pembangunan awal karier akademia: penilaian & kehadiran latihan, pemantauan ECD, semakan status kehadiran kursus bakat, dan perekodan kursus luar. Reka bentuk ledger gelap dengan garis animasi pertumbuhan dan senarai baris yang boleh diklik.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,6 +66,11 @@
     .growth circle{animation:none; opacity:1;}
   }
 
+  .section + .section{margin-top:40px;}
+  .section-title{
+    font-family:"IBM Plex Sans", Arial, sans-serif; font-size:12.5px; letter-spacing:.08em;
+    color:var(--accent); text-transform:uppercase; margin:0 0 2px; font-weight:600;
+  }
   .list{border-top:1px solid var(--line);}
   .row{
     display:block; padding:22px 4px; border-bottom:1px solid var(--line);
@@ -101,58 +106,74 @@
 <body>
 <div class="wrap">
   <header>
-    <p class="eyebrow">Unit Latihan, Jabatan Pendaftar · USIM</p>
-    <h1>Direktori Draf Sistem Kursus &amp; Latihan</h1>
-    <p class="sub">Semua pautan sistem yang digunakan adalah masih draf. Sebarang perubahan akan dikemaskini dari semasa ke semasa.</p>
+    <p class="eyebrow">Program Pembangunan Awal Karier Akademia · USIM</p>
+    <h1>Direktori sistem latihan &amp; penilaian</h1>
+    <p class="sub">Semua pautan sistem yang digunakan untuk menguruskan penilaian, kehadiran dan rekod program pembangunan awal karier akademia, dikumpul dalam satu tempat.</p>
     <svg class="growth" viewBox="0 0 420 72" aria-hidden="true">
       <path class="line" d="M4 58 C 70 56, 90 40, 140 36 S 220 44, 260 26 S 340 14, 416 10" />
       <circle cx="416" cy="10" r="4" />
     </svg>
   </header>
 
-  <div class="list">
-    <a class="row" href="https://penilaiankehadiran-program.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
-      <div class="row-top">
-        <span class="name">Sistem Merekod &amp; Penilaian Pengesahan Kehadiran</span>
-        <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
-      </div>
-      <p class="desc">Rekod kehadiran dan borang penilaian bagi setiap sesi program latihan.</p>
-    </a>
+  <div class="section">
+    <p class="section-title">Bahagian A — Latihan</p>
+    <div class="list">
+      <a class="row" href="https://penilaiankehadiran-program.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
+        <div class="row-top">
+          <span class="name">Sistem Merekod &amp; Penilaian Pengesahan Kehadiran</span>
+          <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
+        </div>
+        <p class="desc">Rekod kehadiran dan borang penilaian bagi setiap sesi program latihan.</p>
+      </a>
 
-    <div class="row disabled">
-      <div class="row-top">
-        <span class="name">Sistem Merekod &amp; Laporan Serta Perancangan Latihan PTJ</span>
-        <span class="meta"><span class="badge">Dalam proses</span></span>
+      <div class="row disabled">
+        <div class="row-top">
+          <span class="name">Sistem Merekod &amp; Laporan Serta Perancangan Latihan PTJ</span>
+          <span class="meta"><span class="badge">Dalam proses</span></span>
+        </div>
+        <p class="desc">Laporan ringkasan program sedang dibangunkan — pautan akan ditambah apabila sedia.</p>
       </div>
-      <p class="desc">Laporan ringkasan program sedang dibangunkan — pautan akan ditambah apabila sedia.</p>
+
+      <a class="row" href="https://sistem-perekodan-kursus-luar.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
+        <div class="row-top">
+          <span class="name">Sistem Merekod &amp; Laporan Pencapaian Kursus Luar</span>
+          <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
+        </div>
+        <p class="desc">Daftar dan rekod penyertaan kursus luar yang diikuti oleh akademia.</p>
+      </a>
+
+      <a class="row" href="https://ul-sistem-keseluruhan-program.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
+        <div class="row-top">
+          <span class="name">Sistem Keseluruhan Laporan Latihan &amp; Sangkutan USIM</span>
+          <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
+        </div>
+        <p class="desc">Laporan keseluruhan bagi latihan dan sangkutan akademia USIM.</p>
+      </a>
     </div>
-
-    <a class="row" href="https://dataecd.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
-      <div class="row-top">
-        <span class="name">Sistem Merekod &amp; Data Bakat Program Pembangunan Awal Karier</span>
-        <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
-      </div>
-      <p class="desc">Pantau kemajuan akademia dalam program pembangunan awal karier dari semasa ke semasa.</p>
-    </a>
-
-    <a class="row" href="https://usercheck.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
-      <div class="row-top">
-        <span class="name">Semakan Status Kehadiran Kursus Program Pembangunan Awal Karier</span>
-        <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
-      </div>
-      <p class="desc">Semak status kehadiran peserta bagi kursus bakat dalam program pembangunan awal karier.</p>
-    </a>
-
-    <a class="row" href="https://sistem-perekodan-kursus-luar.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
-      <div class="row-top">
-        <span class="name">Sistem Merekod &amp; Laporan Pencapaian Kursus Luar</span>
-        <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
-      </div>
-      <p class="desc">Daftar dan rekod penyertaan kursus luar yang diikuti oleh akademia.</p>
-    </a>
   </div>
 
-  <footer>Sila klik untuk percubaan dan semakan dari segi <i>wording</i> yang sesuai.</footer>
+  <div class="section">
+    <p class="section-title">Bahagian B — ECD</p>
+    <div class="list">
+      <a class="row" href="https://dataecd.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
+        <div class="row-top">
+          <span class="name">Sistem Merekod &amp; Data Bakat Program Pembangunan Awal Karier</span>
+          <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
+        </div>
+        <p class="desc">Pantau kemajuan akademia dalam program pembangunan awal karier dari semasa ke semasa.</p>
+      </a>
+
+      <a class="row" href="https://usercheck.aidvlp-pi.workers.dev/" target="_blank" rel="noopener">
+        <div class="row-top">
+          <span class="name">Semakan Status Program Pembangunan Awal Karier</span>
+          <span class="meta"><span class="badge live">Aktif</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></span>
+        </div>
+        <p class="desc">Semak status kehadiran peserta bagi kursus bakat dalam program pembangunan awal karier.</p>
+      </a>
+    </div>
+  </div>
+
+  <footer>Klik mana-mana sistem di atas untuk membukanya dalam tab baharu.</footer>
 </div>
 </body>
 </html>
